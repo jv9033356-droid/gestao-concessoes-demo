@@ -1,0 +1,335 @@
+@media (max-width: 1180px) {
+    .metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .panel-large {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 900px) {
+    :root {
+        --sidebar-width: 270px;
+    }
+
+    .sidebar {
+        transform: translateX(-102%);
+        transition: transform .25s ease;
+    }
+
+    body.sidebar-open .sidebar {
+        transform: translateX(0);
+    }
+
+    .app-shell {
+        padding-left: 0;
+    }
+
+    .mobile-menu-button {
+        display: grid;
+        flex: 0 0 auto;
+    }
+
+    .sidebar-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        background: rgba(4, 18, 33, .48);
+        backdrop-filter: blur(2px);
+    }
+
+    body.sidebar-open .sidebar-backdrop {
+        display: block;
+    }
+
+    .topbar-search {
+        width: min(520px, 100%);
+        margin-left: 0;
+        flex: 1;
+    }
+
+    .user-copy {
+        display: none;
+    }
+
+    .main-content {
+        padding: 22px 18px 28px;
+    }
+
+    .app-footer {
+        padding: 0 18px 24px;
+    }
+}
+
+@media (max-width: 680px) {
+    .topbar {
+        gap: 10px;
+        padding: 10px 12px;
+    }
+
+    .topbar-search {
+        display: none;
+    }
+
+    .topbar-actions {
+        margin-left: auto;
+    }
+
+    .hero {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero .btn {
+        width: 100%;
+    }
+
+    .metrics-grid,
+    .utility-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .metric-card {
+        min-height: 108px;
+    }
+
+    .panel {
+        padding: 16px;
+        border-radius: 14px;
+    }
+
+    .panel-header {
+        align-items: flex-start;
+        margin-bottom: 14px;
+    }
+
+    .empty-state {
+        min-height: 220px;
+        padding: 20px 14px;
+    }
+
+    .empty-state.compact {
+        min-height: 180px;
+    }
+
+    .data-table {
+        min-width: 650px;
+    }
+
+    .app-footer {
+        font-size: .68rem;
+    }
+}
+
+@media (max-width: 420px) {
+    .main-content {
+        padding-inline: 12px;
+    }
+
+    .topbar {
+        min-height: 62px;
+    }
+
+    .avatar {
+        width: 36px;
+        height: 36px;
+    }
+
+    .metric-card {
+        padding: 16px;
+    }
+
+    .company-mark {
+        width: 62px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+
+/* =========================================================
+   SIDEBAR RECOLHIDA EM TODAS AS TELAS
+   ========================================================= */
+
+.sidebar {
+    transform: translateX(-102%);
+    transition: transform .25s ease;
+}
+
+body.sidebar-open .sidebar {
+    transform: translateX(0);
+}
+
+.app-shell {
+    padding-left: 0;
+}
+
+.mobile-menu-button {
+    display: grid;
+    flex: 0 0 auto;
+}
+
+.sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: none;
+    background: rgba(4, 18, 33, .48);
+    backdrop-filter: blur(2px);
+}
+
+body.sidebar-open .sidebar-backdrop {
+    display: block;
+}
+
+/* =========================================================
+   DASHBOARD - AJUSTES MOBILE
+   ========================================================= */
+
+@media (max-width: 680px) {
+
+    /* -----------------------------------------------------
+       BANNER ENERGIA / SANEAMENTO
+       ----------------------------------------------------- */
+
+    .concessionarias-banner {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+
+        width: 100%;
+        min-height: auto;
+        padding: 22px 16px;
+    }
+
+    .banner-companies {
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .banner-company {
+        min-width: 0;
+    }
+
+    .banner-company img {
+        max-width: 130px;
+        height: 48px;
+    }
+
+    .banner-divider {
+        height: 48px;
+    }
+
+    .banner-message {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+
+
+    /* -----------------------------------------------------
+       GRÁFICO - ANDAMENTO DOS PROCESSOS
+       ----------------------------------------------------- */
+
+    .andamento-panel {
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .dashboard-status-chart {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .chart-area {
+        width: 100%;
+        gap: 6px;
+        padding: 20px 4px 0;
+        justify-content: space-between;
+    }
+
+    .chart-column {
+        flex: 1 1 0;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .chart-bar {
+        width: 28px;
+    }
+
+    .chart-label {
+        width: 100%;
+        font-size: .64rem;
+        text-align: center;
+        white-space: normal;
+        line-height: 1.2;
+    }
+
+    .chart-legend {
+        justify-content: center;
+        gap: 12px 16px;
+        flex-wrap: wrap;
+    }
+
+
+    /* -----------------------------------------------------
+       AGENDA
+       ----------------------------------------------------- */
+
+    .deadline-item {
+        grid-template-columns: 54px minmax(0, 1fr);
+        gap: 12px;
+        align-items: start;
+    }
+
+    .deadline-copy {
+        min-width: 0;
+    }
+
+    .deadline-copy strong,
+    .deadline-copy span {
+        white-space: normal;
+        overflow: visible;
+        text-overflow: unset;
+        line-height: 1.3;
+    }
+
+    .deadline-copy strong {
+        font-size: .74rem;
+    }
+
+    .deadline-copy span {
+        font-size: .64rem;
+    }
+
+    .deadline-badge {
+        grid-column: 2;
+        justify-self: start;
+        margin-top: 6px;
+    }
+}
+/* Títulos que ficam direto sobre o fundo escuro. */
+body .page-heading h1,
+body .ce-section-title h2 { color: #fff; }
+body .page-heading p,
+body .ce-section-title p,
+body .ce-search-wrap label,
+body .ce-breadcrumb { color: #c3d3e8; }
+body .back-link,
+body .ce-breadcrumb a,
+body .inst-toolbar .inst-link { color: #8fc1ff; }

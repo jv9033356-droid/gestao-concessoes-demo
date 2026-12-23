@@ -1,0 +1,7 @@
+# Nucleo: configuracao, banco e funcoes. So o PHP usa.
+Require all denied
+
+# Excecao: entrega protegida dos documentos de uploads/.
+<Files "arquivo.php">
+    Require all granted
+</Files>

@@ -1,0 +1,17 @@
+# PAINEL DE CONCESSIONARIAS - protecao da raiz
+# Sem listagem de pastas.
+Options -Indexes
+
+# Ao abrir o painel, mostra a tela inicial (Agua e Luz / Links de internet).
+DirectoryIndex inicio.php index.php
+
+# Arquivos de configuracao, dependencias e textos internos nao abrem no navegador.
+<FilesMatch "\.(json|lock|md|txt|log|sql|ini|bak|env)$">
+    Require all denied
+</FilesMatch>
+
+# Bibliotecas do Composer: so o PHP usa.
+RedirectMatch 404 (?i)/vendor(/|$)
+
+# Esconde a versao do Apache/PHP nas paginas de erro.
+ServerSignature Off

@@ -1,0 +1,81 @@
+/* TELA INICIAL — escolha entre Agua e Luz e Links de internet (15/12/2026) */
+body.inicio {
+    min-height: 100vh; margin: 0; color: #e8f1fb;
+    background: radial-gradient(circle at 20% 0%, #0d2d50 0%, #06182b 55%, #030c17 100%);
+}
+.inicio-conteudo { max-width: 1180px; margin: 0 auto; padding: 40px 28px 60px; }
+
+.inicio-topo { display: flex; align-items: center; gap: 12px; }
+.inicio-topo strong { display: block; font-size: 1.15rem; color: #fff; }
+.inicio-topo small { color: #9fb4cc; font-size: .78rem; }
+.inicio-marca { display: inline-flex; align-items: flex-end; gap: 4px; height: 30px; }
+.inicio-marca i { display: block; width: 7px; border-radius: 3px; background: #3b9bff; }
+.inicio-marca i:nth-child(1) { height: 12px; }
+.inicio-marca i:nth-child(2) { height: 20px; }
+.inicio-marca i:nth-child(3) { height: 30px; }
+
+.inicio h1 { margin: 56px 0 26px; font-size: clamp(1.6rem, 3vw, 2.3rem); color: #fff; }
+
+.inicio-opcoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.inicio-card {
+    position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 18px;
+    min-height: 380px; padding: 30px; overflow: hidden; border: 1px solid rgba(148, 197, 255, .18); border-radius: 22px;
+    color: #fff; text-decoration: none; background: #0a2440; box-shadow: 0 18px 40px rgba(0, 0, 0, .35);
+    transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.inicio-card:hover, .inicio-card:focus-visible {
+    transform: translateY(-4px); border-color: #4da3ff; box-shadow: 0 24px 50px rgba(0, 0, 0, .45), 0 0 0 1px #4da3ff inset;
+}
+.inicio-fundo {
+    position: absolute; inset: 0; z-index: 0; background-size: cover; background-position: center;
+    transition: transform .4s;
+}
+.inicio-fundo::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(3, 12, 23, .15) 0%, rgba(3, 12, 23, .55) 45%, rgba(3, 12, 23, .92) 100%);
+}
+.inicio-card:hover .inicio-fundo { transform: scale(1.04); }
+.inicio-card > :not(.inicio-fundo) { position: relative; z-index: 1; }
+
+.inicio-logos { display: flex; gap: 12px; margin-bottom: auto; }
+.inicio-logos img {
+    height: 44px; max-width: 140px; padding: 8px 12px; object-fit: contain;
+    border-radius: 12px; background: rgba(255, 255, 255, .92);
+}
+.inicio-icone {
+    display: grid; place-items: center; width: 60px; height: 60px; margin-bottom: auto;
+    border-radius: 16px; background: rgba(77, 163, 255, .22); border: 1px solid rgba(77, 163, 255, .5);
+    font-size: 1.8rem; color: #bfe0ff;
+}
+.inicio-texto small { display: block; color: #8ec5ff; font-size: .75rem; font-weight: 800; letter-spacing: .12em; }
+.inicio-texto strong { display: block; margin: 6px 0 8px; font-size: 2rem; }
+.inicio-texto span { color: #c9d8ea; font-size: .95rem; }
+.inicio-entrar {
+    align-self: flex-start; padding: 10px 18px; border-radius: 999px; background: #1f7cf0;
+    font-weight: 800; font-size: .9rem; box-shadow: 0 8px 20px rgba(31, 124, 240, .35);
+}
+
+@media (max-width: 760px) {
+    .inicio-opcoes { grid-template-columns: 1fr; }
+    .inicio-card { min-height: 280px; }
+    .inicio h1 { margin-top: 36px; }
+}
+.inicio-logos-op { flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.inicio-logos-op img { height: 34px; max-width: 120px; padding: 0; border-radius: 0; background: none; }
+.inicio-servico {
+    display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px 10px 12px; border-radius: 14px;
+    background: rgba(6, 24, 43, .55); border: 1px solid rgba(148, 197, 255, .22); backdrop-filter: blur(6px);
+    font-weight: 800; font-size: 1.05rem; color: #fff;
+}
+.inicio-servico svg { width: 26px; height: 26px; }
+.inicio-servico.agua svg { fill: #38bdf8; filter: drop-shadow(0 0 6px rgba(56, 189, 248, .6)); }
+.inicio-servico.luz svg { fill: #fbbf24; filter: drop-shadow(0 0 6px rgba(251, 191, 36, .6)); }
+.inicio-logos-concess { gap: 26px; }
+.inicio-logos-concess img { height: 52px; max-width: 160px; }
+.inicio-logos-concess { align-self: stretch; justify-content: center; }
+.inicio-logos-op img { height: 28px; max-width: 100px; }
+.inicio-logos-concess img { height: 52px; max-width: 160px; }
+/* Logos das operadoras maiores na tela inicial (15/12/2026) */
+.inicio-logos-op { align-self: stretch; justify-content: center; gap: 14px 22px; }
+.inicio-logos-op img { height: 40px; max-width: 135px; }
+.inicio-logos-concess img { height: 52px; max-width: 160px; }

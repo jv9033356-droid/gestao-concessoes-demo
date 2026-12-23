@@ -1,0 +1,26 @@
+/* Extraido de modulos/instalacoes/gerenciar.php em 14/12/2026 (antes ficava dentro da pagina). */
+.inst-management-layout{display:block}
+.inst-form-hidden{display:none}
+.inst-form-visible{display:block}
+.inst-toolbar{display:flex;gap:14px;align-items:center;margin:12px 0}
+.inst-form-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.inst-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:22px 0}
+.inst-card,.inst-panel{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:20px;box-shadow:0 3px 14px rgba(20,40,80,.035)}
+.inst-card small{display:block;color:#64748b;margin-bottom:10px}.inst-card strong{font-size:30px;color:#182a43}
+.inst-panel{margin-bottom:20px}.inst-panel h2{font-size:19px;margin:0 0 15px;color:#182a43}
+.inst-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.inst-field{display:flex;flex-direction:column;gap:6px;min-width:0}.inst-field label{font-weight:600;font-size:13px;color:#334155}
+.inst-field input,.inst-field select,.inst-field textarea{border:1px solid #cbd5e1;border-radius:8px;padding:10px 11px;font:inherit;width:100%;background:white;color:#172536;box-sizing:border-box}
+.inst-field textarea{resize:vertical;min-height:90px}.inst-span2{grid-column:span 2}.inst-span4{grid-column:span 4}
+.inst-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:15px}
+.inst-btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:8px;padding:10px 16px;background:#2463c5;color:white;font:inherit;text-decoration:none;cursor:pointer}
+.inst-btn.secondary{background:#edf2f8;color:#243b53}.inst-note{color:#64748b;font-size:13px}
+.inst-alert{border-radius:10px;padding:13px 16px;margin:18px 0;background:#e8f7ec;color:#166534}.inst-alert.error{background:#fff0f0;color:#991b1b}
+.inst-table-wrap{overflow-x:auto}.inst-table{width:100%;border-collapse:collapse;font-size:14px;min-width:760px}
+.inst-table th,.inst-table td{padding:13px 12px;text-align:left;border-bottom:1px solid #e8edf3;vertical-align:middle}
+.inst-table th{font-size:12px;text-transform:uppercase;letter-spacing:.035em;color:#64748b}
+.inst-pill{display:inline-block;padding:4px 9px;border-radius:20px;font-size:12px;font-weight:600;background:#e5f6eb;color:#13703a}
+.inst-pill.off{background:#f0f2f4;color:#607080}.inst-link{color:#215fc0;text-decoration:none;font-weight:600}
+.inst-pagination{display:flex;gap:12px;align-items:center;justify-content:flex-end;padding-top:16px}
+@media(max-width:1100px){.inst-metrics{grid-template-columns:repeat(2,1fr)}.inst-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.inst-span4{grid-column:span 2}}
+@media(max-width:620px){.inst-metrics,.inst-grid{grid-template-columns:1fr}.inst-span2,.inst-span4{grid-column:span 1}}

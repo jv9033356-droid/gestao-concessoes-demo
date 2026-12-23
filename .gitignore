@@ -1,0 +1,20 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Documentos enviados
+uploads/*
+!uploads/.htaccess
+privado/*
+!privado/.htaccess
+
+# Bancos e dumps (só o exemplo fictício é versionado)
+*.sql
+!banco/estrutura.sql
+!banco/dados_ficticios.sql
+
+# Gerados
+vendor/
+*.log
+*.bak*
